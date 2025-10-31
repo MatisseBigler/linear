@@ -1,4 +1,34 @@
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
 body{
-    font-family: sans-serif;
-    background-color: salmon;
+    font-family: "DM Sans", sans-serif;
+}
+
+ a { 
+    text-decoration: none;
+    color: inherit;
+
+ }
+
+
+ h1 {
+    font-size: 12vw;
+    color: rgb(255, 255, 255);
+    text-shadow: 0 0 0.5em #00f;
+    margin-bottom: 20vh;
+
+}
+
+
+
+/* mise en page */
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
